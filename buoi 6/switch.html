@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    let name = "Phuc";
+    let power = 100;
+    let level = 1;
+    let hp = 100;
+    money =200;
+
+    let choice =Number(prompt(`
+    1 xem thông tin nhân vật;
+    2 tăng sức mạnh;                 
+    3 đổi tên;
+    4 đánh quái;
+    5 hồi máu;
+    6 nhiệm vụ 
+    7 cửa hàng 
+    `));
+    switch (choice) {
+        case 1:
+            alert(
+                `tên nhân vật:` + name + "\n"+
+                `sức mạnh:` + power + "\n"+
+                `level:` + level
+            );
+            break;
+        case 2:
+            power += 10;
+            alert("Sức mạnh nhân vật hiện tại là: " + power);
+            break;
+        case 3:
+            name = prompt("Nhập tên nhân vật mới");
+            alert("Tên nhân vật đã được đổi thành: " + name);
+            break;
+        case 4:
+            hp -=97;
+            level += 1;
+            alert("Bạn đã đánh quái thành công, level hiện tại là: " + level);
+            quaivat += 1;
+            if (hp <= 0) {
+                alert("Nhân vật đã chết!");
+            }
+            break;
+        case 5:
+            hp += 100;
+            alert("Bạn đã hồi máu, HP hiện tại là: " + hp);
+            break;
+        case 6:
+            let answerQuest = prompt("Bạn có muốn nhận nhiệm vụ không?");
+            if (answerQuest == "có") {
+                alert("Bạn đã nhận nhiệm vụ thành công!");
+                quest1 ="Bạn hãy giết 1 con quai để nhận phần thưởng";
+                quaivat = 0;
+                while (quaivat < 1) {
+                }
+            if (quaivat >= 1) {
+                alert("Bạn đã hoàn thành nhiệm vụ và nhận được phần thưởng!");
+                }   
+                level += 1;
+                money += 100;
+            } else {
+                alert("Bạn đã từ chối nhiệm vụ.");
+            }
+            break; 
+         case 7:
+            showStore("Chào mừng bạn đến cửa hàng! Bạn muốn mua gì?");
+            let choiceStore = prompt("Bạn muốn mua gì?) (1: Thuốc hồi máu, 2: Vũ khí, 3: Giáp)"); 
+            break;
+            if (choiceStore == "1") {
+                money =money - 50;
+                alert("Bạn đã mua thuốc hồi máu!");
+                thuocHoiMau += 1;
+            } else if (choiceStore == "2") {
+                money =money - 100;   
+                alert("Bạn đã mua vũ khí!");
+                vuKhi += 1;
+            } else if (choiceStore == "3") {
+                money =money - 150;
+                alert("Bạn đã mua giáp!");
+                giap += 1;
+            } else {
+                alert("Lựa chọn không hợp lệ");
+            }
+        default:
+            alert("Lựa chọn không hợp lệ");
+            break;  
+    }
+</script>
+</body>    
+</html>

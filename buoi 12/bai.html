@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+  <script>
+    let danhsach = [
+      { name: "sach Toan", theloai: "Giao duc" },
+      { name: "sach Van", theloai: "Giao duc" },
+      { name: "Doraemon", theloai: "Truyen tranh" },
+      { name: "Conan", theloai: "Truyen tranh" },
+      { name: "lululala", theloai: "Triet hoc" },
+    ]
+    let luaChon = 0;
+    while (luaChon != 4) {
+      luaChon = Number(prompt(
+        `1. Them sach
+        2. Xoa sach   
+        3. hien thi danh sach
+        4. Thoat`));
+
+      switch (luaChon) {
+        case 1:
+          let tenSach = prompt("Nhập tên sách:");
+          let theLoai = prompt("Nhập thể loại sách:");
+          themSach(tenSach, theLoai);
+          break;
+        case 2:
+          let idDel = Number(prompt(hienThiDanhSach("Nhập id sách muốn xóa:")));
+          xoaSach(idDel);
+          break;
+        case 3:
+          alert(hienThiDanhSach());
+          break;
+        case 4:
+          thoat();
+          break;
+      }
+    }
+    function themSach(sach, theloai) {
+
+      danhsach.push({ name: sach, theloai: theloai });
+    }
+    function xoaSach(id) {
+          danhsach.splice(id, 1);
+    }
+    function hienThiDanhSach() {
+      let textList = "";
+      for (let i = 0; i < danhsach.length; i++) {
+        textList += i + ". " + danhsach[i].name + " Thể loại: " + danhsach[i].theloai + "\n";
+      }
+      return textList;
+    }
+    function thoat() {
+      danhsach = false;
+    }
+
+  </script>
+</body>
+
+</html>

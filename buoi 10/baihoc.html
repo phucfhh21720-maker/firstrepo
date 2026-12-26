@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    let giohang = [
+        { sanpham: "Ao superman", giatien: 100000,donvi:"VND" },
+        { sanpham: "tay thanos", giatien: 200000,donvi:"VND" },
+        { sanpham: "Giay flash", giatien: 300000,donvi:"VND" },
+        { sanpham: "gay phep thuat", giatien: 400000,donvi:"VND" },
+    ];
+    for (let index = 0; index < giohang.length; index++) {
+     console. log(giohang[index].sanpham+"so tien la:"+giohang[index].giatien+giohang[index].donvi);
+    }
+     let loop = true;
+
+while (loop) {
+    let luaChon = prompt("1. Them san pham, 2. Xoa san pham, 3. Thoat");
+    
+    switch (Number(luaChon)) {
+        case 1 === 1:
+            let sanpham = prompt("Nhap ten san pham");
+            let giatien = Number(prompt("Nhap gia tien"));
+            let donvi = prompt("Nhap don vi tien te");
+            giohang.push({ sanpham: sanpham, giatien: giatien, donvi: donvi });
+            console.log(giohang);
+            break;
+            
+        case 2 === 2:
+          xsx=Number(prompt("Nhap vi tri can xoa"));
+          for (let xsx = 0; xsx < giohang.length; xsx++) {
+            giohang.splice(xsx,1)
+            console.log(giohang)
+            };
+            break;
+            
+        case 3 === 3:
+            loop = false;
+            break;
+        default:
+            break;
+    }
+}    
+</script>
+</body>    
+</html>

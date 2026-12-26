@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<body>
+
+    <h1>hello everyone</h1>
+    <img id="king-chess" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA5u4RDFB20-ZKVrqpo3LSZQO2ssHDA5EfrTW8Fm4Rlg&s=10" alt="king chess" width="500" height="600">
+    <p>hom nay la buoi 14</p>
+    <button onclick="nhanKitsune()">bam vao day de nhan kitsune</button> 
+<script>
+    let btn = document.getElementById("kitsune");
+    let img = document.getElementById("move brilliant");
+
+    btn.addEventListener("click", function() {
+        img.hidden = !img.hidden;
+        img.textContent = img.hidden ? "Hien anh" : "an anh";
+    });
+
+</script>   
+<body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    let score = 10
+    let secretNumber = Math.floor(Math.random()*10)+1
+    let guest =0
+    while (guest != secretNumber)  
+     guest =prompt("Doan so tu 1 den 10") 
+    if (guest > secretNumber) {
+      alert ("Qua lon roi");
+      score -=1
+    }else if (guest < secretNumber) {
+     alert ("Qua nho roi")
+     score -=1
+    }else {
+        alert(score)
+    }
+</script>
+</body>    
+</html>
